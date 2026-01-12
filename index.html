@@ -62,12 +62,13 @@
   const NEON_PINK = '#ff4db6';
   const NEON_CYAN = '#35e0ff';
   const messages = [
-    'I',
-    'L',
-    'O',
-    'V',
-    'E',
-    'You'
+    'Hiiiiiiiii, i made this for u :)',
+    'flowers for u my dear',
+    "do u like it so far?",
+    '...more to come!',
+    'click to place more blooms, or go to the next page',
+    'each flower holds a little message for u',
+    'there is a poem at the end :)'
   ];
 
   // Poem stanzas for Scene 4
@@ -129,9 +130,9 @@
     function hintForScene(){
       const h = {
         0:'Tap/click to begin',
-        1:'Move to grow neon blooms · Click to place a memory',
+        1:'Move to grow neon blooms · :)',
         2:'Click to release lanterns into the sky',
-        3:'Connect stars by dragging to reveal the name',
+        3:'Connect stars by tapping to reveal the poem',
         4:''
       };
       hintEl.innerText = h[scene] || '';
@@ -244,7 +245,7 @@
       p.textFont('Lora');
       let elapsed = p.millis() - poemStartTime;
       let stanzaDelay = 2000;
-      let lineSpacing = 40;
+      let lineSpacing = 80;
 
       for (let i = 0; i < poemStanzas.length; i++) {
         let appearTime = i * stanzaDelay;
@@ -322,5 +323,4 @@
   </script>
 </body>
 </html>
-
 
