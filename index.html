@@ -32,7 +32,7 @@
 <body>
   <div id='app'>
     <div class='ui'>
-      <div class='brand'>sidona — A Journey Through the Stars</div>
+      <div class='brand'>Baba — A Journey to say thank you for everything</div>
       <div class='controls'>
         <button class='btn' id='prevBtn'>◀ Prev</button>
         <button class='btn' id='nextBtn'>Next ▶</button>
@@ -40,7 +40,7 @@
     </div>
     <div class='hint' id='hint'>Tap/click to begin · Use touch or mouse · Move to explore</div>
     <div class='microcard' id='microcard'>
-      <h3>Made just for sidona</h3>
+      <h3>Made just for Baba</h3>
       <p>Move your finger to grow neon blooms. Release lanterns and connect the stars to reveal a hidden message.</p>
     </div>
   </div>
@@ -62,27 +62,32 @@
   const NEON_PINK = '#ff4db6';
   const NEON_CYAN = '#35e0ff';
   const messages = [
-    'Hiiiiiiiii, i made this for u :)',
-    'flowers for u my dear',
+    'Hiiiiiiiii, i made this for u, i hope u enjoy it baba :)',
+    'thank u for the car. sry i didnt react much tho):',
     "do u like it so far?",
     '...more to come!',
-    'hey sidu.(^///^)',
+    'hey baba.(^///^)',
     'how was ur day today?',
-    'there is a poem at the end :)'
+    'there is a poem at the end :)',
+    'thank u for everything baba',
+    'i love u moreeee'
   ];
 
   // Poem stanzas for Scene 4
   const poemStanzas = [
-"Sidona,Your smile is sunrise spilling gold,",
-    "Your laugh, a river that won’t grow old.",
-    "Eyes like lanterns in the night,",
-    "Guiding hearts with gentle light.",
-    "Your steps are petals on a breeze,",
-    "Turning ordinary days to ease.",
-    "You are the moon that tames the sea,",
-    "a calm that always comes to me.",
-    "And if loving you meant the same fate as icurus.",
-    "I would gladly take the fall."
+'𝕱𝖔𝖗 𝖒𝖞 𝖇𝖆𝖇𝖆;',
+'𝔱𝔥𝔞𝔫𝔨 𝔲 𝔣𝔬𝔯 𝔟𝔢𝔦𝔫𝔤 𝔴𝔦𝔱𝔥 𝔪𝔢 𝔢𝔳𝔢𝔯𝔶 𝔰𝔱𝔢𝔭 𝔬𝔣 𝔱𝔥𝔢 𝔴𝔞𝔶',
+'𝔱𝔢𝔞𝔠𝔥𝔦𝔫𝔤 𝔪𝔢 𝔱𝔥𝔦𝔫𝔤𝔰 𝔦 𝔫𝔢𝔳𝔢𝔯 𝔨𝔫𝔢𝔴.',
+'ℑ 𝔡𝔬𝔫𝔱 𝔨𝔫𝔬𝔴 𝔥𝔬𝔴 𝔱𝔬 𝔯𝔢𝔭𝔞𝔶 𝔱𝔥𝔢 𝔣𝔞𝔳𝔬𝔯 𝔟𝔲𝔱 𝔦𝔩𝔩 𝔱𝔯𝔶 𝔪𝔶 𝔟𝔢𝔰𝔱',
+'ℑ 𝔨𝔫𝔬𝔴 𝔰𝔬𝔪𝔢𝔱𝔦𝔪𝔢𝔰 𝔦 𝔪𝔦𝔤𝔥𝔱 𝔟𝔢 𝔦𝔤𝔫𝔬𝔯𝔞𝔫𝔱',
+'𝔬𝔯  𝔲𝔫𝔣𝔬𝔠𝔲𝔰𝔢𝔡,',
+'𝔟𝔲𝔱 𝔨𝔫𝔬𝔴',
+'ℑ 𝔩𝔬𝔳𝔢 𝔲 𝔞𝔫𝔡 𝔦 𝔞𝔩𝔴𝔞𝔶𝔰 𝔴𝔦𝔩𝔩,',
+'𝔱𝔦𝔩𝔩 𝔱𝔥𝔢 𝔡𝔞𝔶 𝔦 𝔡𝔦𝔢 𝔞𝔫𝔡 𝔪𝔬𝔯𝔢.',
+'𝔧𝔲𝔰𝔱 𝔨𝔫𝔬𝔴 𝔦𝔣 ℑ 𝔠𝔬𝔲𝔩𝔡 𝔠𝔥𝔬𝔬𝔰𝔢 𝔞 𝔣𝔞𝔱𝔥𝔢𝔯 𝔣𝔬𝔯𝔪 𝔞𝔫𝔶𝔬𝔫𝔢 𝔦𝔫 𝔱𝔥𝔢 𝔴𝔬𝔯𝔩𝔡,',
+'𝔦 𝔴𝔬𝔲𝔩𝔡 𝔠𝔥𝔬𝔬𝔰𝔢 𝔲 𝔴𝔦𝔱𝔥𝔬𝔲𝔱 𝔥𝔢𝔰𝔱𝔦𝔱𝔞𝔱𝔦𝔬𝔫',
+
+'𝔞𝔫𝔡 𝔞𝔰 𝔞𝔩𝔴𝔞𝔶𝔰 𝔦 𝔩𝔬𝔳𝔢 𝔲 𝔪𝔬𝔯𝔢'
   ];
 
   let poemStartTime = 0;
